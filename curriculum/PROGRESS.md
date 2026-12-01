@@ -2,7 +2,7 @@
 
 What's published, and when. Two lessons every weekday, in order. No weekends.
 
-**Last updated:** Monday 2026-11-30
+**Last updated:** Tuesday 2026-12-01
 
 ## Summary
 
@@ -10,10 +10,10 @@ What's published, and when. Two lessons every weekday, in order. No weekends.
 |-------|---------|-----------|--------|
 | 1 - Bayesian thinking, causality and experiments | 001-010 | 10 / 10 | Complete |
 | 2 - Time series, recommenders and graphs | 011-020 | 10 / 10 | Complete |
-| 3 - Transformers, efficient training and reinforcement learning | 021-032 | 4 / 12 | In progress |
+| 3 - Transformers, efficient training and reinforcement learning | 021-032 | 6 / 12 | In progress |
 | 4 - LLM internals, fine-tuning, agents and advanced RAG | 033-044 | 0 / 12 | Not started |
 | 5 - Large-scale data and the advanced capstone | 045-050 | 0 / 6 | Not started |
-| **Total** | **001-050** | **24 / 50** | In progress |
+| **Total** | **001-050** | **26 / 50** | In progress |
 
 ## Published lessons
 
@@ -43,14 +43,16 @@ What's published, and when. Two lessons every weekday, in order. No weekends.
 | 022 - Multi-head attention and positional encodings | Fri 2026-11-27 | [`lessons/phase-3-transformers-and-reinforcement-learning/lesson-022-multi-head-attention-and-positional-encodings/`](../lessons/phase-3-transformers-and-reinforcement-learning/lesson-022-multi-head-attention-and-positional-encodings/) |
 | 023 - A Transformer block you can step through | Mon 2026-11-30 | [`lessons/phase-3-transformers-and-reinforcement-learning/lesson-023-a-transformer-block-you-can-step-through/`](../lessons/phase-3-transformers-and-reinforcement-learning/lesson-023-a-transformer-block-you-can-step-through/) |
 | 024 - A tiny language model, trained end to end | Mon 2026-11-30 | [`lessons/phase-3-transformers-and-reinforcement-learning/lesson-024-a-tiny-language-model-trained-end-to-end/`](../lessons/phase-3-transformers-and-reinforcement-learning/lesson-024-a-tiny-language-model-trained-end-to-end/) |
+| 025 - Making training efficient on a laptop | Tue 2026-12-01 | [`lessons/phase-3-transformers-and-reinforcement-learning/lesson-025-making-training-efficient-on-a-laptop/`](../lessons/phase-3-transformers-and-reinforcement-learning/lesson-025-making-training-efficient-on-a-laptop/) |
+| 026 - Quantisation, distillation and why size isn't destiny | Tue 2026-12-01 | [`lessons/phase-3-transformers-and-reinforcement-learning/lesson-026-quantisation-distillation-and-why-size-isnt-destiny/`](../lessons/phase-3-transformers-and-reinforcement-learning/lesson-026-quantisation-distillation-and-why-size-isnt-destiny/) |
 
 ## Next up
 
-Lessons **025** and **026**, on Tuesday 2026-12-01.
+Lessons **027** and **028**, on Wednesday 2026-12-02.
 
 | Lesson | Path |
 |--------|------|
-| 025 - Making training efficient on a laptop | `lessons/phase-3-transformers-and-reinforcement-learning/lesson-025-making-training-efficient-on-a-laptop/` |
-| 026 - Quantisation, distillation and why size isn't destiny | `lessons/phase-3-transformers-and-reinforcement-learning/lesson-026-quantisation-distillation-and-why-size-isnt-destiny/` |
+| 027 - What reinforcement learning is actually optimising | `lessons/phase-3-transformers-and-reinforcement-learning/lesson-027-what-reinforcement-learning-is-actually-optimising/` |
+| 028 - Value methods: Q-learning you can debug | `lessons/phase-3-transformers-and-reinforcement-learning/lesson-028-value-methods-q-learning-you-can-debug/` |
 
 The full plan is in [CURRICULUM.md](CURRICULUM.md).
