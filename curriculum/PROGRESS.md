@@ -2,7 +2,7 @@
 
 What's published, and when. Two lessons every weekday, in order. No weekends.
 
-**Last updated:** Friday 2026-12-04
+**Last updated:** Monday 2026-12-07
 
 ## Summary
 
@@ -11,9 +11,9 @@ What's published, and when. Two lessons every weekday, in order. No weekends.
 | 1 - Bayesian thinking, causality and experiments | 001-010 | 10 / 10 | Complete |
 | 2 - Time series, recommenders and graphs | 011-020 | 10 / 10 | Complete |
 | 3 - Transformers, efficient training and reinforcement learning | 021-032 | 12 / 12 | Complete |
-| 4 - LLM internals, fine-tuning, agents and advanced RAG | 033-044 | 0 / 12 | Not started |
+| 4 - LLM internals, fine-tuning, agents and advanced RAG | 033-044 | 2 / 12 | In progress |
 | 5 - Large-scale data and the advanced capstone | 045-050 | 0 / 6 | Not started |
-| **Total** | **001-050** | **32 / 50** | In progress |
+| **Total** | **001-050** | **34 / 50** | In progress |
 
 ## Published lessons
 
@@ -51,14 +51,16 @@ What's published, and when. Two lessons every weekday, in order. No weekends.
 | 030 - Actor-critic, reward design and failure modes | Thu 2026-12-03 | [`lessons/phase-3-transformers-and-reinforcement-learning/lesson-030-actor-critic-reward-design-and-failure-modes/`](../lessons/phase-3-transformers-and-reinforcement-learning/lesson-030-actor-critic-reward-design-and-failure-modes/) |
 | 031 - Exploration, generalisation and when to stop | Fri 2026-12-04 | [`lessons/phase-3-transformers-and-reinforcement-learning/lesson-031-exploration-generalisation-and-when-to-stop/`](../lessons/phase-3-transformers-and-reinforcement-learning/lesson-031-exploration-generalisation-and-when-to-stop/) |
 | 032 - Mini-project: a small agent or a small Transformer | Fri 2026-12-04 | [`lessons/phase-3-transformers-and-reinforcement-learning/lesson-032-mini-project-a-small-agent-or-a-small-transformer/`](../lessons/phase-3-transformers-and-reinforcement-learning/lesson-032-mini-project-a-small-agent-or-a-small-transformer/) |
+| 033 - Tokenisers: bytes, subwords and what gets lost | Mon 2026-12-07 | [`lessons/phase-4-llm-internals-agents-and-rag/lesson-033-tokenisers-bytes-subwords-and-what-gets-lost/`](../lessons/phase-4-llm-internals-agents-and-rag/lesson-033-tokenisers-bytes-subwords-and-what-gets-lost/) |
+| 034 - Sampling, temperature and the shape of a distribution | Mon 2026-12-07 | [`lessons/phase-4-llm-internals-agents-and-rag/lesson-034-sampling-temperature-and-the-shape-of-a-distribution/`](../lessons/phase-4-llm-internals-agents-and-rag/lesson-034-sampling-temperature-and-the-shape-of-a-distribution/) |
 
 ## Next up
 
-Lessons **033** and **034**, on Monday 2026-12-07.
+Lessons **035** and **036**, on Tuesday 2026-12-08.
 
 | Lesson | Path |
 |--------|------|
-| 033 - Tokenisers: bytes, subwords and what gets lost | `lessons/phase-4-llm-internals-agents-and-rag/lesson-033-tokenisers-bytes-subwords-and-what-gets-lost/` |
-| 034 - Sampling, temperature and the shape of a distribution | `lessons/phase-4-llm-internals-agents-and-rag/lesson-034-sampling-temperature-and-the-shape-of-a-distribution/` |
+| 035 - KV cache and why inference is a memory problem | `lessons/phase-4-llm-internals-agents-and-rag/lesson-035-kv-cache-and-why-inference-is-a-memory-problem/` |
+| 036 - Context, windows and long documents | `lessons/phase-4-llm-internals-agents-and-rag/lesson-036-context-windows-and-long-documents/` |
 
 The full plan is in [CURRICULUM.md](CURRICULUM.md).
