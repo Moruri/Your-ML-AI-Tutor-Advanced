@@ -2,7 +2,7 @@
 
 What's published, and when. Two lessons every weekday, in order. No weekends.
 
-**Last updated:** Friday 2026-12-11
+**Last updated:** Monday 2026-12-14
 
 ## Summary
 
@@ -11,9 +11,9 @@ What's published, and when. Two lessons every weekday, in order. No weekends.
 | 1 - Bayesian thinking, causality and experiments | 001-010 | 10 / 10 | Complete |
 | 2 - Time series, recommenders and graphs | 011-020 | 10 / 10 | Complete |
 | 3 - Transformers, efficient training and reinforcement learning | 021-032 | 12 / 12 | Complete |
-| 4 - LLM internals, fine-tuning, agents and advanced RAG | 033-044 | 10 / 12 | In progress |
+| 4 - LLM internals, fine-tuning, agents and advanced RAG | 033-044 | 12 / 12 | Complete |
 | 5 - Large-scale data and the advanced capstone | 045-050 | 0 / 6 | Not started |
-| **Total** | **001-050** | **42 / 50** | In progress |
+| **Total** | **001-050** | **44 / 50** | In progress |
 
 ## Published lessons
 
@@ -61,14 +61,16 @@ What's published, and when. Two lessons every weekday, in order. No weekends.
 | 040 - Agents that call tools, built carefully | Thu 2026-12-10 | [`lessons/phase-4-llm-internals-agents-and-rag/lesson-040-agents-that-call-tools-built-carefully/`](../lessons/phase-4-llm-internals-agents-and-rag/lesson-040-agents-that-call-tools-built-carefully/) |
 | 041 - Where agent loops break | Fri 2026-12-11 | [`lessons/phase-4-llm-internals-agents-and-rag/lesson-041-where-agent-loops-break/`](../lessons/phase-4-llm-internals-agents-and-rag/lesson-041-where-agent-loops-break/) |
 | 042 - Advanced RAG: chunking, hybrid retrieval and reranking | Fri 2026-12-11 | [`lessons/phase-4-llm-internals-agents-and-rag/lesson-042-advanced-rag-chunking-hybrid-retrieval-and-reranking/`](../lessons/phase-4-llm-internals-agents-and-rag/lesson-042-advanced-rag-chunking-hybrid-retrieval-and-reranking/) |
+| 043 - Evaluating retrieval and grounded generation | Mon 2026-12-14 | [`lessons/phase-4-llm-internals-agents-and-rag/lesson-043-evaluating-retrieval-and-grounded-generation/`](../lessons/phase-4-llm-internals-agents-and-rag/lesson-043-evaluating-retrieval-and-grounded-generation/) |
+| 044 - Mini-project: a grounded assistant | Mon 2026-12-14 | [`lessons/phase-4-llm-internals-agents-and-rag/lesson-044-mini-project-a-grounded-assistant/`](../lessons/phase-4-llm-internals-agents-and-rag/lesson-044-mini-project-a-grounded-assistant/) |
 
 ## Next up
 
-Lessons **043** and **044**, on Monday 2026-12-14.
+Lessons **045** and **046**, on Tuesday 2026-12-15.
 
 | Lesson | Path |
 |--------|------|
-| 043 - Evaluating retrieval and grounded generation | `lessons/phase-4-llm-internals-agents-and-rag/lesson-043-evaluating-retrieval-and-grounded-generation/` |
-| 044 - Mini-project: a grounded assistant | `lessons/phase-4-llm-internals-agents-and-rag/lesson-044-mini-project-a-grounded-assistant/` |
+| 045 - Data that doesn't fit in memory | `lessons/phase-5-large-scale-data-and-capstone/lesson-045-data-that-doesnt-fit-in-memory/` |
+| 046 - Streaming, windows and late events | `lessons/phase-5-large-scale-data-and-capstone/lesson-046-streaming-windows-and-late-events/` |
 
 The full plan is in [CURRICULUM.md](CURRICULUM.md).
