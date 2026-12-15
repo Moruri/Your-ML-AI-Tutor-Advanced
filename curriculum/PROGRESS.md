@@ -2,7 +2,7 @@
 
 What's published, and when. Two lessons every weekday, in order. No weekends.
 
-**Last updated:** Monday 2026-12-14
+**Last updated:** Tuesday 2026-12-15
 
 ## Summary
 
@@ -12,8 +12,8 @@ What's published, and when. Two lessons every weekday, in order. No weekends.
 | 2 - Time series, recommenders and graphs | 011-020 | 10 / 10 | Complete |
 | 3 - Transformers, efficient training and reinforcement learning | 021-032 | 12 / 12 | Complete |
 | 4 - LLM internals, fine-tuning, agents and advanced RAG | 033-044 | 12 / 12 | Complete |
-| 5 - Large-scale data and the advanced capstone | 045-050 | 0 / 6 | Not started |
-| **Total** | **001-050** | **44 / 50** | In progress |
+| 5 - Large-scale data and the advanced capstone | 045-050 | 2 / 6 | In progress |
+| **Total** | **001-050** | **46 / 50** | In progress |
 
 ## Published lessons
 
@@ -63,14 +63,16 @@ What's published, and when. Two lessons every weekday, in order. No weekends.
 | 042 - Advanced RAG: chunking, hybrid retrieval and reranking | Fri 2026-12-11 | [`lessons/phase-4-llm-internals-agents-and-rag/lesson-042-advanced-rag-chunking-hybrid-retrieval-and-reranking/`](../lessons/phase-4-llm-internals-agents-and-rag/lesson-042-advanced-rag-chunking-hybrid-retrieval-and-reranking/) |
 | 043 - Evaluating retrieval and grounded generation | Mon 2026-12-14 | [`lessons/phase-4-llm-internals-agents-and-rag/lesson-043-evaluating-retrieval-and-grounded-generation/`](../lessons/phase-4-llm-internals-agents-and-rag/lesson-043-evaluating-retrieval-and-grounded-generation/) |
 | 044 - Mini-project: a grounded assistant | Mon 2026-12-14 | [`lessons/phase-4-llm-internals-agents-and-rag/lesson-044-mini-project-a-grounded-assistant/`](../lessons/phase-4-llm-internals-agents-and-rag/lesson-044-mini-project-a-grounded-assistant/) |
+| 045 - Data that doesn't fit in memory | Tue 2026-12-15 | [`lessons/phase-5-large-scale-data-and-capstone/lesson-045-data-that-doesnt-fit-in-memory/`](../lessons/phase-5-large-scale-data-and-capstone/lesson-045-data-that-doesnt-fit-in-memory/) |
+| 046 - Streaming, windows and late events | Tue 2026-12-15 | [`lessons/phase-5-large-scale-data-and-capstone/lesson-046-streaming-windows-and-late-events/`](../lessons/phase-5-large-scale-data-and-capstone/lesson-046-streaming-windows-and-late-events/) |
 
 ## Next up
 
-Lessons **045** and **046**, on Tuesday 2026-12-15.
+Lessons **047** and **048**, on Wednesday 2026-12-16.
 
 | Lesson | Path |
 |--------|------|
-| 045 - Data that doesn't fit in memory | `lessons/phase-5-large-scale-data-and-capstone/lesson-045-data-that-doesnt-fit-in-memory/` |
-| 046 - Streaming, windows and late events | `lessons/phase-5-large-scale-data-and-capstone/lesson-046-streaming-windows-and-late-events/` |
+| 047 - Training at a scale you can still debug | `lessons/phase-5-large-scale-data-and-capstone/lesson-047-training-at-a-scale-you-can-still-debug/` |
+| 048 - Capstone, part 1: choose and scope | `lessons/phase-5-large-scale-data-and-capstone/lesson-048-capstone-part-1-choose-and-scope/` |
 
 The full plan is in [CURRICULUM.md](CURRICULUM.md).
