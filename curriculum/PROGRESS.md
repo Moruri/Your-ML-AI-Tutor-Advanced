@@ -2,7 +2,7 @@
 
 What's published, and when. Two lessons every weekday, in order. No weekends.
 
-**Last updated:** Wednesday 2026-12-16
+**Last updated:** Thursday 2026-12-17
 
 ## Summary
 
@@ -12,8 +12,8 @@ What's published, and when. Two lessons every weekday, in order. No weekends.
 | 2 - Time series, recommenders and graphs | 011-020 | 10 / 10 | Complete |
 | 3 - Transformers, efficient training and reinforcement learning | 021-032 | 12 / 12 | Complete |
 | 4 - LLM internals, fine-tuning, agents and advanced RAG | 033-044 | 12 / 12 | Complete |
-| 5 - Large-scale data and the advanced capstone | 045-050 | 4 / 6 | In progress |
-| **Total** | **001-050** | **48 / 50** | In progress |
+| 5 - Large-scale data and the advanced capstone | 045-050 | 6 / 6 | Complete |
+| **Total** | **001-050** | **50 / 50** | Complete |
 
 ## Published lessons
 
@@ -67,14 +67,11 @@ What's published, and when. Two lessons every weekday, in order. No weekends.
 | 046 - Streaming, windows and late events | Tue 2026-12-15 | [`lessons/phase-5-large-scale-data-and-capstone/lesson-046-streaming-windows-and-late-events/`](../lessons/phase-5-large-scale-data-and-capstone/lesson-046-streaming-windows-and-late-events/) |
 | 047 - Training at a scale you can still debug | Wed 2026-12-16 | [`lessons/phase-5-large-scale-data-and-capstone/lesson-047-training-at-a-scale-you-can-still-debug/`](../lessons/phase-5-large-scale-data-and-capstone/lesson-047-training-at-a-scale-you-can-still-debug/) |
 | 048 - Capstone, part 1: choose and scope | Wed 2026-12-16 | [`lessons/phase-5-large-scale-data-and-capstone/lesson-048-capstone-part-1-choose-and-scope/`](../lessons/phase-5-large-scale-data-and-capstone/lesson-048-capstone-part-1-choose-and-scope/) |
+| 049 - Capstone, part 2: build and evaluate | Thu 2026-12-17 | [`lessons/phase-5-large-scale-data-and-capstone/lesson-049-capstone-part-2-build-and-evaluate/`](../lessons/phase-5-large-scale-data-and-capstone/lesson-049-capstone-part-2-build-and-evaluate/) |
+| 050 - Capstone, part 3: ship, reflect and what you'd do next | Thu 2026-12-17 | [`lessons/phase-5-large-scale-data-and-capstone/lesson-050-capstone-part-3-ship-reflect-and-what-youd-do-next/`](../lessons/phase-5-large-scale-data-and-capstone/lesson-050-capstone-part-3-ship-reflect-and-what-youd-do-next/) |
 
 ## Next up
 
-Lessons **049** and **050**, on Thursday 2026-12-17. These are the last two lessons of the track.
-
-| Lesson | Path |
-|--------|------|
-| 049 - Capstone, part 2: build and evaluate | `lessons/phase-5-large-scale-data-and-capstone/lesson-049-capstone-part-2-build-and-evaluate/` |
-| 050 - Capstone, part 3: ship, reflect and what you'd do next | `lessons/phase-5-large-scale-data-and-capstone/lesson-050-capstone-part-3-ship-reflect-and-what-youd-do-next/` |
+Nothing: the track is complete. All 50 lessons (001-050) are published.
 
 The full plan is in [CURRICULUM.md](CURRICULUM.md).
